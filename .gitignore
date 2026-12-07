@@ -1,0 +1,6 @@
+*.nc
+*.zip
+cams_tmp/
+Poppins-Bold.ttf
+.ruff_cache/
+__pycache__/
